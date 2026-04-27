@@ -106,7 +106,7 @@ function App() {
 
     try {
       const response = await axios.post(
-        "http://localhost:3000/recommend",
+        "http://localhost:3008/recommend",
         formData
       );
 
